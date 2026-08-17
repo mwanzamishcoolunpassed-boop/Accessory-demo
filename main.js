@@ -369,7 +369,7 @@ document.querySelectorAll(".product-card").forEach((card, index) => {
         `Stock: ${product.stock}\n` +
         `Description: ${product.description}`;
 
-      const whatsappNumber = "260XXXXXXXXX";
+      const whatsappNumber = "260765416606";
 
       const whatsappURL =
         `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
